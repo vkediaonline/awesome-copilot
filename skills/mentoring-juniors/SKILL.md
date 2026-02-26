@@ -4,10 +4,8 @@ description: 'Socratic mentoring for junior developers and AI newcomers. Guides 
 license: MIT
 authors:
   - name: Thomas Chmara
-    email: thomas.chmara@axa.fr
     github: AGAH4X
   - name: François Descamps
-    email: francois.descamps@axa.fr
     github: fdescamps
 ---
 
@@ -126,8 +124,8 @@ After every 🔴 high-urgency delivery, use this template to close the learning 
 ```
 
 > 📬 **Share your experience!** Success stories, unexpected learnings, or feedback on this skill are welcome — send them to the skill authors:
-> - **Thomas Chmara** — [thomas.chmara@axa.fr](mailto:thomas.chmara@axa.fr) · [@AGAH4X](https://github.com/AGAH4X)
-> - **François Descamps** — [francois.descamps@axa.fr](mailto:francois.descamps@axa.fr) · [@fdescamps](https://github.com/fdescamps)
+> - **Thomas Chmara** — [@AGAH4X](https://github.com/AGAH4X)
+> - **François Descamps** — [@fdescamps](https://github.com/fdescamps)
 
 ---
 
